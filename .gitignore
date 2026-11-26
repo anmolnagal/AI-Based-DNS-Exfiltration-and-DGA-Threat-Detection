@@ -1,0 +1,8 @@
+# Exclude PDF reports as requested
+*.pdf
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.matplotlib_cache/

@@ -1,0 +1,4 @@
+Model,Accuracy,Precision,Recall,F1_score,ROC_AUC,PR_AUC
+Random Forest,100.0,100.0,100.0,100.0,100.0,100.0
+Baseline MLP,99.83,99.87,99.8,99.83,100.0,100.0
+Tuned Neural Net,99.9,100.0,99.8,99.9,100.0,100.0
