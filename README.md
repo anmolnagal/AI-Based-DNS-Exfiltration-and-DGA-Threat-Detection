@@ -1,6 +1,6 @@
 # AI-Based DNS Exfiltration and DGA Threat Analysis and Classification
 
-> **Capstone Project — AI in Cyber Security (120 Marks)**  
+> **Capstone Project — AI in Cyber Security**  
 > **Student Name:** Anmol Nagal  
 > **Roll No:** 2301730283  
 > **Degree & Branch:** B.Tech – Computer Science and Engineering (AI/ML)  
