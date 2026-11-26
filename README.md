@@ -188,4 +188,4 @@ jupyter notebook dns_dga_detection_capstone.ipynb
 * **Roll Number:** 2301730283
 * **Degree:** B.Tech – Computer Science and Engineering (AI/ML)
 * **Section:** Section E
-* **Institution:** AI in Cyber Security Cohort
+
